@@ -63,6 +63,9 @@ tokio-util = { workspace = true }
 
 [dev-dependencies]
 burn-ndarray = { path = "../burn-ndarray", version = "=0.20.0-pre.5" }
+clap = { workspace = true }
+reqwest = { workspace = true, features = ["json"] }
+serde_json = { workspace = true }
 
 [package.metadata.docs.rs]
 features = ["doc"]
